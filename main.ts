@@ -1,3 +1,9 @@
+// Moonledger Tide — a quiet night-dock fishing game where the moon runs the ledger.
+// Eight moon phases cycle over the harbour, and each phase changes which of the 24 fish
+// in the almanac will bite, how boldly they pull, and what a patient angler can land.
+// This program hands the finished game in: it stages the static game/ files and the
+// screenshots into the output folder and writes the dossier summary the judge reads.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -21,6 +27,8 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+console.log('Moonledger Tide: handing in the night-dock fishing game (8 moon phases, 24 fish).');
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
