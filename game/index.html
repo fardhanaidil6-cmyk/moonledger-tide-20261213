@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonledger Tide — night-dock fishing</title>
+<style>
+  html,body{margin:0;padding:0;background:#04121e;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+       font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:relative;line-height:0}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;
+         box-shadow:0 0 60px rgba(64,224,208,.25);cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sea" width="1280" height="720"></canvas></div>
+<script src="src/moon-phases-and-tide.js"></script>
+<script src="src/fish-catalog.js"></script>
+<script src="src/audio-blips.js"></script>
+<script src="src/scene-rendering.js"></script>
+<script src="src/logbook-and-hud.js"></script>
+<script src="src/fishing-game.js"></script>
+</body>
+</html>
